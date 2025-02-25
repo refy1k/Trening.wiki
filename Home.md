@@ -1,1 +1,1 @@
-Welcome to the Trening wiki!
+# Welcome to the Trening wiki!
